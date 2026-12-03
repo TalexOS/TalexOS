@@ -7,6 +7,7 @@
 
 
 ### 純粋な速さを、その手に。
+#### Pure speed, in your hands.
 
 </div>
 
