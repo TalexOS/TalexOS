@@ -22,8 +22,14 @@
  * SOFTWARE.
  */
 
-void kernel_main( void ) {
-  while(1) {
-    __asm__("hlt");
-  }
+__attribute__((section(".multiboot")))
+const unsigned int header[] = { 0x1BADB002, 0, -0x1BADB002 };
+
+void _start(void){
+    volatile char *vram = (char *)0xb8000;
+    for (int i =0; i < 2000; i++){
+        vram[i * 2] = ' ';
+        vram[i * 2 + 1] = 0x66; //ここでオレンジにする
+    }
+    while(1);
 }
