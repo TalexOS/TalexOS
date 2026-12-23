@@ -1,0 +1,10 @@
+cat << 'EOF' > .gitignore
+*.elf
+*.bin
+*.o
+build/
+dist/
+
+mk
+mk.exe
+EOF
